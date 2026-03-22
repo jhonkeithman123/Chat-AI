@@ -1,0 +1,13 @@
+{
+  "name": "chat-ai-monorepo",
+  "private": true,
+  "packageManager": "pnpm@8.8.0",
+  "workspaces": [
+    "apps/*",
+    "services/*"
+  ],
+  "scripts": {
+    "build": "echo \"Run workspace build\"",
+    "start": "echo \"Start workspace\""
+  }
+}
